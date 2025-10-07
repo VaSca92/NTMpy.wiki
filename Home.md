@@ -1,5 +1,5 @@
 # The purpose of the code
-# Structure of the program
+# Structure of the Wiki
 ## Graphical User Interface
 ### Installation
 ## Python Package
