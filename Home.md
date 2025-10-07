@@ -1,5 +1,5 @@
 # The purpose of the code
-# How to use the program 
+# Structure of the program
 ## Graphical User Interface
 ### Installation
 ## Python Package
