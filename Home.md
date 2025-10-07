@@ -1,4 +1,4 @@
-# The purpose of the code
+## The purpose of the code
 # Structure of the Wiki
 ## Graphical User Interface
 ### Installation
