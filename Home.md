@@ -1,8 +1,8 @@
 <p align="center"><img src="https://github.com/VaSca92/NTMpy/blob/master/gui/img/logo_NTMpy.png" width="500" height="250" /></p>
 
 ## The Purpose of the Code
-NTMpy is an open source code for the simulation of the 1D Two Temperature Model (TTM or 2TM) and 1D Three Temperature Model (TTM or 3TM). These models are often used in the physics of condensed matter, and in particular for experiments of ultrafast dynamics.<br>
-The mathematical model are 
+NTMpy is an open source code for the simulation of the 1D Two Temperature Model (TTM or 2TM) and 1D Three Temperature Model (TTM or 3TM). These models are often used in the physics of condensed matter, and in particular for experiments of ultrafast dynamics. The typical experiment consists in heating a material sample with a short laser pulse and measuring the reflectivity variation in the next few picoseconds using the pump-probe techniques. Detailed description of the physics underneath and the experimental method can be found in literature (https://doi.org/10.1016/S0301-0104(99)00330-4) <br>  
+Considering the general case of a multi-layer material, the mathematical models are 
 
 $$
 \begin{cases}
@@ -26,7 +26,9 @@ for the three temperature model. In the above equations <br>
 * $\rho$ is the mass density in the $i$-th layer of material (the material properties are piecewise homogeneous) <br>
 * $C_{Ki}$ and $k_{Ki}$ are the specific heat and thermal conductivity of the system $K = E,L,S$ in the $i$-th layer of material <br>
 * $G_{KHi}$ is the thermal coupling coefficient between the system $K$ and $H$ (with $K,H\in \lbrace E,L,S\rbrace$) in the $i$-th layer <br>
-* $S(x,t)$ is the energy generation/ source <br>
+* $S(x,t)$ is the energy generation/energy source <br>
+
+The resolution of the TTM equations often requires numerical methods. While several tools are available online (either free or paid), they generally require the user a decent programming skills or a relatively long learning time. The purpose of NTMpy is to provide a free, lightweight, and easy-to-use tool to solve the TMM equations for experimental physicist in ultrafast dynamics. 
 
 ## Structure of the Wiki
 ## Graphical User Interface
