@@ -52,7 +52,11 @@ The recommended workflow for the simulation is the following:</br>
 ## Further Development 
 
 ## Reference Material
-[NTMpy: An open source package for solving coupled parabolic differential equations in the framework of the three-temperature model](https://www.sciencedirect.com/science/article/pii/S0010465521001028)
+A detailed description of NTMpy methods and validation is provided in the reference paper:<br>
+[NTMpy: An open source package for solving coupled parabolic differential equations in the framework of the three-temperature model](https://www.sciencedirect.com/science/article/pii/S0010465521001028)<br>
+
+<p align="justify">Consider that the paper refers to the <a href="https://github.com/udcm-su/NTMpy">ufficial release</a>, but the version developed on this repository has new features and some functions have different names, as described in this Wiki. In the next few subsections, the mathematical methods and validation, described in the paper, are briefly summarized.</p>
+
 #### Mathematical Method 
 #### Validation
 #### Citation
