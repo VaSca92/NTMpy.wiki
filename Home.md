@@ -51,5 +51,5 @@ The recommended workflow for the simulation is the following:</br>
 
 ## Further Development 
 
-## Methods, Validation and Citation
+## Reference Material
 [NTMpy: An open source package for solving coupled parabolic differential equations in the framework of the three-temperature model](https://www.sciencedirect.com/science/article/pii/S0010465521001028)
