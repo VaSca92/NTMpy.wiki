@@ -37,15 +37,16 @@ for the three temperature model. In the above equations <br>
 <p align="justify">The resolution of the TTM equations often requires numerical methods. While several tools are available online (either free or paid), they generally require the user a decent programming skills or a relatively long learning time. The purpose of NTMpy is to provide a free, lightweight, and easy-to-use tool to solve the TMM equations for experimental physicist in ultrafast dynamics. </p>
 
 ## Structure of the Wiki
+The [first page](https://github.com/VaSca92/NTMpy/wiki/0.-Getting-Started) of the wiki gives a quick introduction with example to both the GUI and the Python package with some simple example.<br>
 The recommended workflow for the simulation is the following:</br>
 
-<p align="center">set material properties &rarr; set source properties &rarr; run simulation &rarr; visualize results &rarr; fit parameters (if necessary)</p>
+<p align="center"><a href="https://github.com/VaSca92/NTMpy/wiki/1.-Material-Properties">set material properties</a> &rarr; <a href="https://github.com/VaSca92/NTMpy/wiki/2.-Heat-Source">set source properties</a> &rarr; <a href="https://github.com/VaSca92/NTMpy/wiki/3.-Run-the-Simulation">run simulation</a> &rarr; <a href="https://github.com/VaSca92/NTMpy/wiki/4.-Plots-and-Visualization">visualize results</a> &rarr; <a href="https://github.com/VaSca92/NTMpy/wiki/5.-Parameter-Fitting">fit parameters</a> (if necessary)</p>
 
 <p align="justify"> Each step is described in a separate page of the wiki. NTMpy can be used either with a Graphical User Interface (GUI) or as Python package, writing the code you need. Each page of the guide presents the instructions for both the GUI and the Python package.</p>
 
 Two extra pages are present:</br>
-* "Other features" include other available funcions, not usually needed for the experimentalist, available in the code
-* "Files organization" describes the folder structure of the code, in case the user wants to retrieve some specific file or just explore the code
+* [Other features](https://github.com/VaSca92/NTMpy/wiki/6.-Other-Features) include other available funcions, not usually needed for the experimentalist, available in the code
+* [Files organization](https://github.com/VaSca92/NTMpy/wiki/7.-Files-Organization) describes the folder structure of the code, in case the user wants to retrieve some specific file or just explore the code
 
 ## Installation and dependencies
 
