@@ -1,3 +1,5 @@
+The wiki is still under construction (08/10/2025)<br>
+
 <p align="center"><img src="https://github.com/VaSca92/NTMpy/blob/master/gui/img/logo_NTMpy.png" width="500" height="250" /></p>
 
 ## The Purpose of the Code
@@ -34,9 +36,9 @@ The resolution of the TTM equations often requires numerical methods. While seve
 
 ## Structure of the Wiki
 ## Graphical User Interface
-### Installation
+### Installation and dependencies
 ## Python Package
-### Installation
+### Installation and dependencies
 ## Further Development 
 ## Reference and Validation
 ## Citation
