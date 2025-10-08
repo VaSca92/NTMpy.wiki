@@ -43,6 +43,10 @@ The recommended workflow for the simulation is the following:</br>
 
 <p align="justify"> Each step is described in a separate page of the wiki. NTMpy can be used either with a Graphical User Interface (GUI) or as Python package, writing the code you need. Each page of the guide presents the instructions for both the GUI and the Python package.</p>
 
+Two extra pages are present:</br>
+* "Other features" include other available funcions, not usually needed for the experimentalist, available in the code
+* "File organization" describes the folder structure of the code, in case the user wants to retrieve some specific file or just explore the code
+
 ## Installation and dependencies
 
 ### Graphical User Interface
