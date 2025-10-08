@@ -37,15 +37,19 @@ for the three temperature model. In the above equations <br>
 <p align="justify">The resolution of the TTM equations often requires numerical methods. While several tools are available online (either free or paid), they generally require the user a decent programming skills or a relatively long learning time. The purpose of NTMpy is to provide a free, lightweight, and easy-to-use tool to solve the TMM equations for experimental physicist in ultrafast dynamics. </p>
 
 ## Structure of the Wiki
-The recommended workflow for the simulation 
+The recommended workflow for the simulation is the following:</br>
 
-## Graphical User Interface
+<p align="center">set material properties &rarr; set source properties &rarr; run simulation &rarr; visualize results &rarr; fit parameters (if necessary)</p>
 
-### Installation and dependencies
+<p align="justify"> Each step is described in a separate page of the wiki. NTMpy can be used either with a Graphical User Interface (GUI) or as Python package, writing the code you need. Each page of the guide presents the instructions for both the GUI and the Python package.</p>
 
-## Python Package
+### Graphical User Interface
 
-### Installation and dependencies
+#### Installation and dependencies
+
+### Python Package
+
+#### Installation and dependencies
 
 ## Further Development 
 
