@@ -1,7 +1,9 @@
 <p align="center"><img src="https://github.com/VaSca92/NTMpy/blob/master/gui/img/logo_NTMpy.png" width="500" height="250" /></p>
 
 ## The Purpose of the Code
-NTMpy is an open source code for the simulation of the 1D Two Temperature Model (TTM or 2TM) and 1D Three Temperature Model (TTM or 3TM). These models are often used in the physics of condensed matter, and in particular for experiments of ultrafast dynamics. The typical experiment consists in heating a material sample with a short laser pulse and measuring the reflectivity variation in the next few picoseconds using the pump-probe techniques. Detailed description of the physics underneath and the experimental method can be found in literature (https://doi.org/10.1016/S0301-0104(99)00330-4) <br>  
+NTMpy is an open source code for the simulation of the 1D Two Temperature Model (TTM or 2TM) and 1D Three Temperature Model (TTM or 3TM). These models are often used in the physics of condensed matter, and in particular for experiments of ultrafast dynamics. The typical experiment consists in heating a material sample with a short laser pulse and measuring the reflectivity variation in the next few picoseconds using the pump-probe techniques. Detailed description of the physics underneath and the experimental method can be found in literature:
+* [Electron and lattice dynamics following optical excitation of metals](https://doi.org/10.1016/S0301-0104(99)00330-4) <br>
+
 Considering the general case of a multi-layer material, the mathematical models are 
 
 $$
