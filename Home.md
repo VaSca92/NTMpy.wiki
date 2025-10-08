@@ -45,7 +45,7 @@ The recommended workflow for the simulation is the following:</br>
 
 Two extra pages are present:</br>
 * "Other features" include other available funcions, not usually needed for the experimentalist, available in the code
-* "File organization" describes the folder structure of the code, in case the user wants to retrieve some specific file or just explore the code
+* "Files organization" describes the folder structure of the code, in case the user wants to retrieve some specific file or just explore the code
 
 ## Installation and dependencies
 
