@@ -51,6 +51,8 @@ Two extra pages are present:</br>
 ## Installation and dependencies
 
 ### Graphical User Interface
+<p align="justify">The GUI does not require any installation. You can download the files on the repository and run on <code>launch.py</code> with Python to initialize the GUI. The GUI requires eel and jinja2, which can be installed using the command <code>pip install eel[jinja2]</code>.<br>
+The other dependencies required to run the solver and visualize the results are <code>numpy</code>, <code>matplotlib</code>, <code>bspline</code> and <code>tqdm</code>. Each of these packages can be installed with the command <code>pip install</code> followed by the package name.</p>
 
 ### Python Package
 
