@@ -63,10 +63,12 @@ A detailed description of NTMpy methods and validation is provided in the refere
 <p align="justify">Consider that the paper refers to the <a href="https://github.com/udcm-su/NTMpy">ufficial release</a>, but the version developed on this repository has new features and some functions have different names, as described in this Wiki. In the next few subsections, the mathematical methods and validation, described in the paper, are briefly summarized.</p>
 
 #### Mathematical Method
-NTMpy uses a combination of finite element method (FEM), for the space discretization, and explicit Euler (EE) method, for the time evolution. The FEM uses splines as basis functions and the collocation method, i.e. impose the differential equation to be satisfied in a given set of points. The time step for the EE method is generated automatically considering the fastest modes obtainable in a realistic range of temperatures.
+<p align="justify">
+NTMpy uses a combination of finite element method (FEM), for the space discretization, and explicit Euler (EE) method, for the time evolution. The FEM uses splines as basis functions and the collocation method, i.e. impose the differential equation to be satisfied in a given set of points. The time step for the EE method is generated automatically considering the fastest modes obtainable in a realistic range of temperatures.</p>
 
 #### Validation
-NTMpy validation is described in the reference paper: the validation includes comparison with analytical results for the linear case, a comparison with matlab `pdepe` function for the solution of the 2 temperature heat equation and with COMSOL for the transfer matrix method. Finally, NTMpy is also tested in real experiments, as reported in the reference paper.
+<p align ="justify">
+NTMpy validation is described in the reference paper: the validation includes comparison with analytical results for the linear case, a comparison with matlab <code>pdepe</code> function for the solution of the 2 temperature heat equation and with COMSOL for the transfer matrix method. Finally, NTMpy is also tested in real experiments, as reported in the reference paper. </p>
 
 #### Citation
 Please, cite the code using the reference [paper](https://www.sciencedirect.com/science/article/pii/S0010465521001028):</br>
